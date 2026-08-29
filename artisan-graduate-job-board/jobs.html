@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Find Jobs - WorkLink</title>
+    <link rel="icon" type="image/svg+xml" href="assets/favicon.svg">
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<header class="navbar">
+    <div class="logo">WorkLink</div>
+
+    <nav>
+        <a href="index.html">Home</a>
+        <a href="jobs.html">Jobs</a>
+        <a href="login.html">Login</a>
+    </nav>
+</header>
+
+<main class="section">
+
+    <h1>Find Opportunities</h1>
+    <p>Search for graduate and artisan jobs.</p>
+
+    <div class="search-box">
+        <input type="text" id="searchInput" placeholder="Search jobs...">
+
+        <select id="categoryFilter">
+            <option value="">All Categories</option>
+            <option value="Graduate">Graduate</option>
+            <option value="Artisan">Artisan</option>
+        </select>
+
+        <button class="btn" onclick="filterJobs()">Search</button>
+    </div>
+
+    <div id="jobList" class="job-list"></div>
+
+</main>
+
+<script src="data/jobs.js"></script>
+<script src="js/jobs.js"></script>
+
+</body>
+</html>

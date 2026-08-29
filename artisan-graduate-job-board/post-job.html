@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Post Job - WorkLink</title>
+    <link rel="icon" type="image/svg+xml" href="assets/favicon.svg">
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<div class="auth-container">
+
+    <div class="auth-card">
+
+        <h1>Post a Job</h1>
+
+        <form id="jobForm">
+
+            <label>Job Title</label>
+            <input type="text" id="jobTitle" placeholder="e.g. Electrician" required>
+
+            <label>Company / Employer</label>
+            <input type="text" id="company" required>
+
+            <label>Category</label>
+            <select id="jobCategory" required>
+                <option value="">Select category</option>
+                <option value="Graduate">Graduate</option>
+                <option value="Artisan">Artisan</option>
+            </select>
+
+            <label>Location</label>
+            <input type="text" id="location" placeholder="e.g. Makurdi" required>
+
+            <label>Salary</label>
+            <input type="text" id="salary" placeholder="e.g. ₦150,000/month">
+
+            <label>Job Description</label>
+            <textarea id="description" rows="6" required></textarea>
+
+            <button type="submit" class="btn full">
+                Publish Job
+            </button>
+
+        </form>
+
+    </div>
+
+</div>
+
+<script src="js/employer.js"></script>
+
+</body>
+</html>

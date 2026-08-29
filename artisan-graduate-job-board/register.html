@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Create Account - WorkLink</title>
+    <link rel="icon" type="image/svg+xml" href="assets/favicon.svg">
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<div class="auth-container">
+    <div class="auth-card">
+        <h1>Create Account</h1>
+        <p>Join WorkLink today.</p>
+
+        <form id="registerForm">
+
+            <label>Full Name</label>
+            <input type="text" id="name" placeholder="Your full name" required>
+
+            <label>Email</label>
+            <input type="email" id="email" placeholder="you@example.com" required>
+
+            <label>Password</label>
+            <input type="password" id="password" placeholder="Create password" required>
+
+            <label>Account Type</label>
+            <select id="role" required>
+                <option value="">Select account type</option>
+                <option value="job-seeker">Job Seeker</option>
+                <option value="employer">Employer</option>
+            </select>
+
+            <button type="submit" class="btn full">Create Account</button>
+
+        </form>
+
+        <p class="auth-link">
+            Already have an account?
+            <a href="login.html">Login</a>
+        </p>
+    </div>
+</div>
+
+<script src="js/auth.js"></script>
+</body>
+</html>

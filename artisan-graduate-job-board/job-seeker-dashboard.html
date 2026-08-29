@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Job Seeker Dashboard - WorkLink</title>
+    <link rel="icon" type="image/svg+xml" href="assets/favicon.svg">
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<header class="navbar">
+    <div class="logo">WorkLink</div>
+    <nav>
+        <a href="jobs.html">Find Jobs</a>
+        <a href="index.html">Logout</a>
+    </nav>
+</header>
+
+<main class="section">
+
+    <h1>Job Seeker Dashboard</h1>
+    <p>Welcome back! Manage your job search here.</p>
+
+    <div class="dashboard-grid">
+
+        <div class="stat-card">
+            <h3><span class="metric-icon">A</span> Applications</h3>
+            <strong id="userApplicationsCount">0</strong>
+            <small>Active</small>
+        </div>
+
+        <div class="stat-card">
+            <h3><span class="metric-icon">S</span> Saved Jobs</h3>
+            <strong id="savedJobsCount">0</strong>
+            <small>Tracked</small>
+        </div>
+
+        <div class="stat-card">
+            <h3><span class="metric-icon">I</span> Interviews</h3>
+            <strong id="interviewCount">0</strong>
+            <small>Scheduled</small>
+        </div>
+
+        <div class="stat-card">
+            <h3><span class="metric-icon">P</span> Profile Match</h3>
+            <strong>92%</strong>
+            <small>Strong fit</small>
+        </div>
+
+    </div>
+
+    <div class="dashboard-stack">
+        <div class="expandable-card">
+            <button class="expand-trigger" type="button">
+                <span><span class="metric-icon small">S</span> Saved Jobs</span>
+                <span class="expand-indicator">+</span>
+            </button>
+            <div class="expand-content">
+                <div id="savedJobs" class="list-card"></div>
+            </div>
+        </div>
+
+        <div class="expandable-card">
+            <button class="expand-trigger" type="button">
+                <span><span class="metric-icon small">T</span> Shortlisted Jobs</span>
+                <span class="expand-indicator">+</span>
+            </button>
+            <div class="expand-content">
+                <div id="shortlistedJobs" class="list-card"></div>
+            </div>
+        </div>
+
+        <div class="expandable-card">
+            <button class="expand-trigger" type="button">
+                <span><span class="metric-icon small">I</span> Interview Schedule</span>
+                <span class="expand-indicator">+</span>
+            </button>
+            <div class="expand-content">
+                <div id="interviewList" class="list-card"></div>
+            </div>
+        </div>
+    </div>
+
+    <div class="card">
+        <h2>Recent Applications</h2>
+
+        <table>
+            <thead>
+                <tr>
+                    <th>Position</th>
+                    <th>Company</th>
+                    <th>Status</th>
+                </tr>
+            </thead>
+            <tbody id="applicationTableBody"></tbody>
+        </table>
+    </div>
+
+</main>
+
+<script src="data/jobs.js"></script>
+<script src="js/jobs.js"></script>
+<script>
+    document.querySelectorAll('.expand-trigger').forEach((button) => {
+        button.addEventListener('click', () => {
+            const card = button.closest('.expandable-card');
+            card.classList.toggle('open');
+        });
+    });
+</script>
+
+</body>
+</html>
